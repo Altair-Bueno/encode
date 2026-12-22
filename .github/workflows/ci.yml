@@ -7,6 +7,8 @@ on:
     branches:
       - "master"
       - "main"
+env:
+  MISE_TASK_RUN_AUTO_INSTALL: "false"
 jobs:
   typos-cli:
     name: typos
@@ -14,40 +16,24 @@ jobs:
     steps:
       - name: Fetch Repository
         uses: actions/checkout@v7
-      - name: Install Typos
-        uses: taiki-e/install-action@v2.91.3
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.2
         with:
-          tool: typos-cli
-      - name: run typos
-        run: typos
+          install_args: typos
+      - name: Run typos
+        run: mise run typos
 
-  taplo-toml-fmt:
-    name: taplo fmt
+  oxfmt:
     runs-on: ubuntu-latest
     steps:
       - name: Fetch Repository
         uses: actions/checkout@v7
-      - name: Install Taplo
-        uses: taiki-e/install-action@v2.91.3
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.2
         with:
-          tool: taplo-cli
-      - name: Run Taplo
-        id: taplo
-        run: taplo fmt --check --diff
-
-  prettier-fmt:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Fetch Repository
-        uses: actions/checkout@v7
-      - name: Run Prettier
-        uses: creyD/prettier_action@v4.6
-        with:
-          dry: true
-          prettier_version: 3.9.6
-          prettier_options:
-            --check **/*.{md,js,ts,jsx,tsx,json,yml,yaml,css,scss,html}
-            !CHANGELOG.md
+          install_args: aqua:oxc-project/oxc/oxfmt
+      - name: Run check-oxfmt
+        run: mise run check-oxfmt
 
   define-matrix:
     runs-on: ubuntu-latest
@@ -134,8 +120,7 @@ jobs:
     if: always()
     needs:
       - typos-cli
-      - taplo-toml-fmt
-      - prettier-fmt
+      - oxfmt
       - rust-checks
       - coverage
     runs-on: ubuntu-latest
