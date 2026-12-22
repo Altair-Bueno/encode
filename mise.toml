@@ -1,0 +1,42 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+min_version = "2026.12"
+
+[tools]
+node = "26.15.1"
+"npm:prettier" = "3.10.3"
+taplo = "0.10.0"
+typos = "1.53.0"
+
+[hooks]
+postinstall = "mise generate git-pre-commit --write --hook pre-commit --task pre-commit"
+
+[tasks.check-typos]
+description = "Check the spelling"
+run = "typos"
+
+[tasks.check-toml]
+description = "Check the formatting of the TOML files"
+run = "taplo fmt --check --diff"
+
+[tasks.check-prettier]
+description = "Check the formatting of the Markdown, JSON and YAML files"
+run = "prettier --check '**/*.{md,js,ts,jsx,tsx,json,yml,yaml,css,scss,html}' '!CHANGELOG.md'"
+
+[tasks.check-rust]
+description = "Check the formatting of the Rust code"
+run = "cargo fmt --all -- --check"
+
+[tasks.test]
+description = "Run the tests with every feature"
+run = [
+  "cargo test --all-features --all-targets",
+  "cargo test --all-features --doc",
+]
+
+[tasks.lint]
+description = "Lint the crate with every feature"
+run = "cargo clippy --all-features"
+
+[tasks.pre-commit]
+description = "Run the fast checks before each commit"
+depends = ["check-typos", "check-toml", "check-prettier", "check-rust"]

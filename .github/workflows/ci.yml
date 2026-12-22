@@ -7,6 +7,8 @@ on:
     branches:
       - "master"
       - "main"
+env:
+  MISE_TASK_RUN_AUTO_INSTALL: "false"
 jobs:
   typos-cli:
     name: typos
@@ -14,12 +16,12 @@ jobs:
     steps:
       - name: Fetch Repository
         uses: actions/checkout@v7
-      - name: Install Typos
-        uses: taiki-e/install-action@v2.91.3
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.2
         with:
-          tool: typos-cli
-      - name: run typos
-        run: typos
+          install_args: typos
+      - name: Run check-typos
+        run: mise run check-typos
 
   taplo-toml-fmt:
     name: taplo fmt
@@ -27,27 +29,24 @@ jobs:
     steps:
       - name: Fetch Repository
         uses: actions/checkout@v7
-      - name: Install Taplo
-        uses: taiki-e/install-action@v2.91.3
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.2
         with:
-          tool: taplo-cli
-      - name: Run Taplo
-        id: taplo
-        run: taplo fmt --check --diff
+          install_args: taplo
+      - name: Run check-toml
+        run: mise run check-toml
 
   prettier-fmt:
     runs-on: ubuntu-latest
     steps:
       - name: Fetch Repository
         uses: actions/checkout@v7
-      - name: Run Prettier
-        uses: creyD/prettier_action@v4.6
+      - name: Install tools
+        uses: jdx/mise-action@v5.6.2
         with:
-          dry: true
-          prettier_version: 3.9.6
-          prettier_options:
-            --check **/*.{md,js,ts,jsx,tsx,json,yml,yaml,css,scss,html}
-            !CHANGELOG.md
+          install_args: node npm:prettier
+      - name: Run check-prettier
+        run: mise run check-prettier
 
   define-matrix:
     runs-on: ubuntu-latest
