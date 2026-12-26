@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.2](https://github.com/Altair-Bueno/encode/compare/v2.0.1...v2.0.2) - 2026-12-26
+
+### Other
+
+- *(deps)* update release-plz/action digest to 657f8e1 ([#85](https://github.com/Altair-Bueno/encode/pull/85))
+- *(deps)* update jdx/mise-action action to v5.7.1 ([#84](https://github.com/Altair-Bueno/encode/pull/84))
+- *(deps)* update taiki-e/install-action action to v2.91.10 ([#83](https://github.com/Altair-Bueno/encode/pull/83))
+- *(deps)* update dependency mr-boxington to v2.6.0 ([#82](https://github.com/Altair-Bueno/encode/pull/82))
+- *(deps)* update taiki-e/install-action action to v2.91.9 ([#81](https://github.com/Altair-Bueno/encode/pull/81))
+- *(deps)* update taiki-e/install-action action to v2.91.8 ([#80](https://github.com/Altair-Bueno/encode/pull/80))
+- *(deps)* update jdx/mise-action action to v5.7.0 ([#79](https://github.com/Altair-Bueno/encode/pull/79))
+- *(deps)* update codecov/codecov-action digest to 84b9289 ([#78](https://github.com/Altair-Bueno/encode/pull/78))
+- *(deps)* update taiki-e/install-action action to v2.91.7 ([#77](https://github.com/Altair-Bueno/encode/pull/77))
+- *(deps)* pin dependencies ([#74](https://github.com/Altair-Bueno/encode/pull/74))
+- switch from Dependabot to Renovate and manage tools with mise ([#73](https://github.com/Altair-Bueno/encode/pull/73))
+- *(deps)* bump taiki-e/install-action ([#72](https://github.com/Altair-Bueno/encode/pull/72))
+- *(deps)* bump taiki-e/install-action ([#71](https://github.com/Altair-Bueno/encode/pull/71))
+- *(deps)* bump taiki-e/install-action ([#70](https://github.com/Altair-Bueno/encode/pull/70))
+- *(deps)* bump taiki-e/install-action ([#69](https://github.com/Altair-Bueno/encode/pull/69))
+- *(deps)* bump taiki-e/install-action ([#67](https://github.com/Altair-Bueno/encode/pull/67))
+- *(deps)* bump taiki-e/install-action ([#65](https://github.com/Altair-Bueno/encode/pull/65))
+
 ## [2.0.1](https://github.com/Altair-Bueno/encode/compare/v2.0.0...v2.0.1) - 2026-11-14
 
 ### Fixed
