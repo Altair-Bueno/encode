@@ -7,6 +7,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.2](https://github.com/Altair-Bueno/encode/compare/v2.0.1...v2.0.2) - 2027-01-02
+
+### Other
+
+- *(deps)* update jdx/mise-action action to v5.9.1 ([#98](https://github.com/Altair-Bueno/encode/pull/98))
+- *(deps)* update dependency typos to v1.54.1 ([#97](https://github.com/Altair-Bueno/encode/pull/97))
+- *(deps)* update taiki-e/install-action action to v2.91.16 ([#96](https://github.com/Altair-Bueno/encode/pull/96))
+- *(deps)* update dependency mr-boxington to v2.7.2 ([#95](https://github.com/Altair-Bueno/encode/pull/95))
+- *(deps)* update dependency typos to v1.54.0 ([#94](https://github.com/Altair-Bueno/encode/pull/94))
+- *(deps)* update github actions ([#93](https://github.com/Altair-Bueno/encode/pull/93))
+- *(deps)* update taiki-e/install-action action to v2.91.14 ([#92](https://github.com/Altair-Bueno/encode/pull/92))
+- *(deps)* update taiki-e/install-action action to v2.91.13 ([#90](https://github.com/Altair-Bueno/encode/pull/90))
+- *(deps)* update dependency mr-boxington to v2.7.1 ([#91](https://github.com/Altair-Bueno/encode/pull/91))
+- *(deps)* update jdx/mise-action action to v5.8.0 ([#89](https://github.com/Altair-Bueno/encode/pull/89))
+- *(deps)* update taiki-e/install-action action to v2.91.12 ([#88](https://github.com/Altair-Bueno/encode/pull/88))
+- *(deps)* update taiki-e/install-action action to v2.91.11 ([#87](https://github.com/Altair-Bueno/encode/pull/87))
+- *(deps)* update dependency mr-boxington to v2.6.1 ([#86](https://github.com/Altair-Bueno/encode/pull/86))
+- *(deps)* update release-plz/action digest to 657f8e1 ([#85](https://github.com/Altair-Bueno/encode/pull/85))
+- *(deps)* update jdx/mise-action action to v5.7.1 ([#84](https://github.com/Altair-Bueno/encode/pull/84))
+- *(deps)* update taiki-e/install-action action to v2.91.10 ([#83](https://github.com/Altair-Bueno/encode/pull/83))
+- *(deps)* update dependency mr-boxington to v2.6.0 ([#82](https://github.com/Altair-Bueno/encode/pull/82))
+- *(deps)* update taiki-e/install-action action to v2.91.9 ([#81](https://github.com/Altair-Bueno/encode/pull/81))
+- *(deps)* update taiki-e/install-action action to v2.91.8 ([#80](https://github.com/Altair-Bueno/encode/pull/80))
+- *(deps)* update jdx/mise-action action to v5.7.0 ([#79](https://github.com/Altair-Bueno/encode/pull/79))
+- *(deps)* update codecov/codecov-action digest to 84b9289 ([#78](https://github.com/Altair-Bueno/encode/pull/78))
+- *(deps)* update taiki-e/install-action action to v2.91.7 ([#77](https://github.com/Altair-Bueno/encode/pull/77))
+- *(deps)* pin dependencies ([#74](https://github.com/Altair-Bueno/encode/pull/74))
+- switch from Dependabot to Renovate and manage tools with mise ([#73](https://github.com/Altair-Bueno/encode/pull/73))
+- *(deps)* bump taiki-e/install-action ([#72](https://github.com/Altair-Bueno/encode/pull/72))
+- *(deps)* bump taiki-e/install-action ([#71](https://github.com/Altair-Bueno/encode/pull/71))
+- *(deps)* bump taiki-e/install-action ([#70](https://github.com/Altair-Bueno/encode/pull/70))
+- *(deps)* bump taiki-e/install-action ([#69](https://github.com/Altair-Bueno/encode/pull/69))
+- *(deps)* bump taiki-e/install-action ([#67](https://github.com/Altair-Bueno/encode/pull/67))
+- *(deps)* bump taiki-e/install-action ([#65](https://github.com/Altair-Bueno/encode/pull/65))
+
 ## [2.0.1](https://github.com/Altair-Bueno/encode/compare/v2.0.0...v2.0.1) - 2026-11-14
 
 ### Fixed
